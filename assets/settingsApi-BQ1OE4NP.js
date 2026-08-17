@@ -1,0 +1,1 @@
+import{t as e}from"./supabaseClient-DimdLWAW.js";async function t(){let{data:t,error:n}=await e.from(`store_settings`).select(`*`).single();if(n)throw n;return t}async function n(t){let{data:n,error:r}=await e.from(`store_settings`).update({...t,updated_at:new Date().toISOString()}).eq(`id`,!0).select().single();if(r)throw r;return n}export{n,t};
