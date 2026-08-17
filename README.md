@@ -9,24 +9,6 @@ A full-stack e-commerce storefront: **React 19** + **Vite 8** + **Tailwind CSS v
 - **Supabase** — Postgres database, Auth (email/password + password reset), Row-Level Security
 - Lucide React icons, plain JavaScript
 
-## Getting Started
-
-```bash
-npm install
-```
-
-Copy `.env.example` to `.env` — it's already filled in with this project's real Supabase credentials:
-
-```bash
-cp .env.example .env
-```
-
-Then run:
-
-```bash
-npm run dev
-```
-
 ## Backend (Supabase)
 
 **Project:** `technova-electronics-store` (ref `wtggjquqkefrdujybzpw`), org "TechNova Project", free tier.
@@ -101,3 +83,8 @@ src/
 - Product reviews shown on the product page are still generated mock text, not the `reviews` table — wire up `ProductReviews.jsx` to that table if you want real review submission.
 - No image upload — the admin product form takes an image **URL** (paste a link or a `/images/products/...` path you've placed in `public/`).
 - Coupon codes (`TECHNOVA10`, `SAVE15`, `WELCOME5`) are hardcoded client-side, not a database table.
+
+## Amin Testing
+-Email: userjan33@gmail.com
+-Password: 123Kh@168
+
